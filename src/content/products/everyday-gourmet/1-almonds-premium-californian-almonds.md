@@ -1,7 +1,7 @@
 ---
 category: everyday-gourmet
 title: "Almonds: Premium Californian Almonds"
-price: 910
+price: 1000
 images:
   - almonds-1.jpg
   - almonds-2.jpg
