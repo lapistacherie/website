@@ -1,7 +1,7 @@
 ---
 category: everyday-gourmet
 title: "Pistachios: Premium Roasted & Salted Pistachios"
-price: 600
+price: 640
 images:
   - pistachios-1.jpg
   - pistachios-2.jpg
